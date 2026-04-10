@@ -34,6 +34,9 @@ def calcular_score(consulta, documento, documentos):
     return score
 
 consulta = ["créditos", "académicos"]
+#consulta = ["Consejo", "Académico"]
+#consulta = ["doctorado", "convalidación"]
+
 
 resultados = []
 
@@ -47,3 +50,5 @@ for pos, (doc_id, score, doc) in enumerate(resultados, 1):
     print(f"{pos}. Documento {doc_id} - Score: {score:.4f}")
     print(doc)
     print()
+
+    
