@@ -22,7 +22,7 @@ Para poder ejecutar el codigo debera seguir los siguientes pasos.
 <img width="1430" height="750" alt="image" src="https://github.com/user-attachments/assets/67e90e98-92b4-430b-9cad-e598c58f1b48" />
 
 
-Y finalmente ejecute el comando: python main.py para ejecutar el codigo.
+- Y finalmente ejecute el comando: python main.py para ejecutar el codigo.
 <img width="390" height="19" alt="image" src="https://github.com/user-attachments/assets/82d7be7c-accc-40de-869d-eb6265d5cdd0" />
 <img width="1239" height="577" alt="image" src="https://github.com/user-attachments/assets/3a594b50-2664-4239-8533-6945b0965501" />
 
